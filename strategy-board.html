@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI社員チーム 戦略ボード｜発信・集客</title>
+<style>
+  :root {
+    --bg: #f7f5f0; --card: #ffffff; --ink: #2b2b2b; --muted: #6b6b6b;
+    --line: #e4e0d8; --accent: #2f6f5e; --accent-soft: #e6f0ec; --warn: #9a5b00; --warn-soft: #fbf1e1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1c1d1f; --card:#26282b; --ink:#ecebe8; --muted:#a6a6a3; --line:#3a3c40;
+            --accent:#7fc4ae; --accent-soft:#2b3a35; --warn:#e3b071; --warn-soft:#3a3226; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; line-height:1.7; }
+  main { max-width: 960px; margin: 0 auto; padding: 32px 20px 56px; }
+  header p { color: var(--muted); margin: 4px 0 0; }
+  h1 { font-size: 1.6rem; margin: 0; }
+  h2 { font-size: 1.05rem; margin: 0 0 12px; color: var(--accent); }
+  .grid { display:grid; gap:16px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; }
+  .label { font-size:.8rem; color:var(--muted); margin:0; }
+  .value { font-weight:600; margin:4px 0 0; }
+  section { margin-top: 28px; }
+  .flow { display:flex; flex-wrap:wrap; align-items:stretch; gap:8px; }
+  .step { flex:1 1 180px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .step b { display:block; }
+  .step code { font-size:.8rem; color:var(--muted); }
+  .arrow { align-self:center; color:var(--muted); font-size:1.2rem; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); font-size:.92rem; }
+  th { background:var(--accent-soft); font-weight:600; }
+  tr:last-child td { border-bottom:none; }
+  ul { margin:0; padding-left:1.2em; }
+  .note { background:var(--warn-soft); border-left:4px solid var(--warn); border-radius:8px; padding:12px 14px; }
+  .request { background:var(--accent-soft); border-radius:12px; padding:16px; font-weight:600; }
+  footer { margin-top:32px; color:var(--muted); font-size:.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>AI社員チーム 戦略ボード</h1>
+    <p>発信・集客チーム ／ 最初の仕事：1週間分のSNS投稿文</p>
+  </header>
+
+  <div class="grid">
+    <div class="card"><p class="label">目的</p><p class="value">発信・集客</p></div>
+    <div class="card"><p class="label">最初の仕事と完成形</p><p class="value">SNS投稿文 1日1本×7本<br>（そのまま貼れる文章）</p></div>
+    <div class="card"><p class="label">読み手</p><p class="value">近所に住んでいて、<br>まだお店を知らない人</p></div>
+    <div class="card"><p class="label">材料</p><p class="value">本人が渡す画像<br>（実務のときに指定）</p></div>
+  </div>
+
+  <section>
+    <h2>チームの流れ</h2>
+    <div class="flow">
+      <div class="step"><b>① 企画</b><code>post_planner</code><br>画像と読み手から、7日分のテーマと切り口を決める</div>
+      <div class="arrow">→</div>
+      <div class="step"><b>② 執筆</b><code>post_writer</code><br>そのまま貼れる投稿文を7本書く</div>
+      <div class="arrow">→</div>
+      <div class="step"><b>③ 確認</b><code>post_checker</code><br>表現・個人情報の写り込み・伝わりやすさを確認</div>
+      <div class="arrow">→</div>
+      <div class="step"><b>④ 本人へ提出</b><br>7本＋確認事項の一覧</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>7日間の切り口（例）</h2>
+    <table>
+      <thead><tr><th>日</th><th>切り口</th><th>ねらい</th></tr></thead>
+      <tbody>
+        <tr><td>1日目</td><td>お店の紹介</td><td>何のお店か・どこにあるかを知ってもらう</td></tr>
+        <tr><td>2日目</td><td>商品・サービス</td><td>何ができるかを具体的に伝える</td></tr>
+        <tr><td>3日目</td><td>よくある質問</td><td>初めての人の不安をへらす</td></tr>
+        <tr><td>4日目</td><td>人・お店の雰囲気</td><td>親しみを持ってもらう</td></tr>
+        <tr><td>5日目</td><td>ちょっとした豆知識</td><td>役に立つお店だと感じてもらう</td></tr>
+        <tr><td>6日目</td><td>地域とのつながり</td><td>「近所のお店」として覚えてもらう</td></tr>
+        <tr><td>7日目</td><td>来店のすすめ</td><td>次の一歩をやわらかく促す</td></tr>
+      </tbody>
+    </table>
+    <p class="label">※ 実際の切り口は、渡された画像に合わせて post_planner が決めます。</p>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>品質の基準</h2>
+      <ul>
+        <li>やさしく具体的な文章</li>
+        <li>「行ってみようかな」と思える</li>
+        <li>誇大表現・根拠のない数字を使わない</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>相談するとき</h2>
+      <ul>
+        <li>画像の内容が読み取れない</li>
+        <li>価格・営業時間などの事実が不明</li>
+        <li>→ 推測せず本人に聞く</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>しないこと</h2>
+      <ul>
+        <li>投稿・公開・外部への送信</li>
+        <li>お金・アカウント接続</li>
+        <li>指定されていないファイルを読む</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>分担の仕組み</h2>
+    <p class="note">保存した3人の役割（<code>.claude/agents/</code>）は、Claude Codeで使える標準の担当に、役割の内容を本文で渡して動かします。定義ファイルを保存しただけで、その名前が登録済みになったとは扱いません。</p>
+  </section>
+
+  <section>
+    <h2>最初の依頼文</h2>
+    <p class="request">「この画像を使って、AI社員チームで1週間分のSNS投稿文を作ってください。」</p>
+    <p class="label">画像を添付するか、画像のファイル名を指定して送ってください。</p>
+  </section>
+
+  <footer>設定ファイル：CLAUDE.md ／ .claude/agents/post_planner.md・post_writer.md・post_checker.md</footer>
+</main>
+</body>
+</html>
